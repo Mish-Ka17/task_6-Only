@@ -1,0 +1,29 @@
+.news-list__group {
+	margin-top: 20px;
+}
+.news-list__group h2 {
+	font-weight: 700;
+}
+.news-item__picture {
+    margin-bottom: 15px;
+}
+
+.news-item__picture img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+.content {
+	display: flex;
+}
+.news-list__item {
+	margin-top: 20px;
+}
+.news-list__item h3 {
+	font-weight: 500;
+}
+
+.news-list__text {
+	margin-left: 10px;
+
+}
